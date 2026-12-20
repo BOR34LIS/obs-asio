@@ -624,7 +624,6 @@ public:
 		BigInteger  in      = 0;
 		BigInteger  out     = 0;
 		in.setRange(0, in_chs.size(), true);
-		out.setRange(0, out_chs.size(), true);
 		juce::String err;
 
 		/* Open Up Particular Device */
